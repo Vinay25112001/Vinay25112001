@@ -21,6 +21,7 @@ A browser tool that sizes electric vertical take-off aircraft from a mission and
 
 | Project | What it is |
 |---|---|
+| [Galileo redshift](https://github.com/Vinay25112001/galileo-redshift) | Checks Einstein's relativity with real clock data from two satellites in oval orbits ([run it in your browser](https://colab.research.google.com/github/Vinay25112001/galileo-redshift/blob/main/try_it.ipynb)) |
 | [Systems Thinking and MBSE with SysML v2](https://github.com/Vinay25112001/systems-thinking-mbse-sysml-v2) | A 15-week graduate course with an interactive learning studio ([open](https://vinay25112001.github.io/systems-thinking-mbse-sysml-v2/)) |
 | [MBSE course portal](https://github.com/Vinay25112001/wsu-mbse-portal) | 30 interactive lectures on model-based systems engineering ([open](https://vinay25112001.github.io/wsu-mbse-portal/)) |
 | [AeroVision](https://github.com/Vinay25112001/AeroVision) | A small in-browser airfoil lab using thin-airfoil theory ([open](https://vinay25112001.github.io/AeroVision/)) |
